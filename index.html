@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brothers Unique Collection</title>
+<meta name="claude:search" content="A simple mobile link page with two big buttons that open a Facebook business page and a personal Facebook profile. Visitors scan a QR code and choose which one to open. Similar to a Linktree style page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fff;--card:#fff;--text:#000;--muted:#555;--blue:#000;--blue-text:#fff;--alt:#fff;--alt-text:#000;--border:#000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#fff;--card:#fff;--text:#000;--muted:#555;--blue:#000;--blue-text:#fff;--alt:#fff;--alt-text:#000;--border:#000}}
+:root[data-theme="dark"]{--bg:#fff;--card:#fff;--text:#000;--muted:#555;--blue:#000;--blue-text:#fff;--alt:#fff;--alt-text:#000;--border:#000}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:32px 24px;width:100%;max-width:420px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.08);border:1px solid #d9d9d9;background:#f6f6f6}
+h1{font-size:1.5rem;margin:0 0 8px}
+p{color:var(--muted);margin:0 0 24px;line-height:1.5}
+a.btn{display:flex;flex-direction:column;gap:3px;align-items:center;justify-content:center;text-decoration:none;border-radius:14px;padding:18px 16px;margin-top:20px;font-weight:700;font-size:1.1rem;letter-spacing:.2px;background:linear-gradient(180deg,#2e2e2e 0%,#000 100%);color:#fff;border:1px solid #000;box-shadow:0 6px 0 #555,0 12px 20px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .12s ease,box-shadow .12s ease}
+a.btn small{font-weight:400;font-size:.85rem;opacity:.7}
+a.btn.alt{background:linear-gradient(180deg,#fff 0%,#e6e6e6 100%);color:#000;border:1px solid #bbb;box-shadow:0 6px 0 #b5b5b5,0 12px 20px rgba(0,0,0,.15),inset 0 1px 0 #fff}
+a.btn:hover{transform:translateY(-2px)}a.btn:active{transform:translateY(5px);box-shadow:0 1px 0 #999,0 4px 8px rgba(0,0,0,.2)}a.btn:focus-visible{outline:3px solid #000;outline-offset:4px}
+@media (prefers-color-scheme:dark){
+:root:not([data-theme="light"]) body{background:#000;color:#fff}
+:root:not([data-theme="light"]) p{color:#aaa}
+:root:not([data-theme="light"]) .card{background:#0d0d0d;border-color:#2a2a2a;box-shadow:0 24px 60px rgba(255,255,255,.05)}
+:root:not([data-theme="light"]) a.btn{background:linear-gradient(180deg,#fff 0%,#e4e4e4 100%);color:#000;border-color:#fff;box-shadow:0 6px 0 #8a8a8a,0 12px 20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.9)}
+:root:not([data-theme="light"]) a.btn.alt{background:linear-gradient(180deg,#2e2e2e 0%,#141414 100%);color:#fff;border-color:#555;box-shadow:0 6px 0 #3d3d3d,0 12px 20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.18)}
+:root:not([data-theme="light"]) a.btn:active{box-shadow:0 1px 0 #555,0 4px 8px rgba(0,0,0,.6)}
+:root:not([data-theme="light"]) a.btn:focus-visible{outline-color:#fff}
+}
+:root[data-theme="dark"] body{background:#000;color:#fff}
+:root[data-theme="dark"] p{color:#aaa}
+:root[data-theme="dark"] .card{background:#0d0d0d;border-color:#2a2a2a;box-shadow:0 24px 60px rgba(255,255,255,.05)}
+:root[data-theme="dark"] a.btn{background:linear-gradient(180deg,#fff 0%,#e4e4e4 100%);color:#000;border-color:#fff;box-shadow:0 6px 0 #8a8a8a,0 12px 20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.9)}
+:root[data-theme="dark"] a.btn.alt{background:linear-gradient(180deg,#2e2e2e 0%,#141414 100%);color:#fff;border-color:#555;box-shadow:0 6px 0 #3d3d3d,0 12px 20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.18)}
+:root[data-theme="dark"] a.btn:active{box-shadow:0 1px 0 #555,0 4px 8px rgba(0,0,0,.6)}
+:root[data-theme="dark"] a.btn:focus-visible{outline-color:#fff}
+</style>
+</head>
+<body>
+<!--
+  ============================================================
+  লিংক বদলাতে চাইলে নিচের দুইটা href="..." এর ভেতরের লিংক বদলান।
+  To update links: change the two href="..." values below.
+  Business button  = first <a class="btn" ...>
+  Personal button  = second <a class="btn alt" ...>
+  ============================================================
+-->
+<main class="card">
+<h1>Brothers Unique Collection</h1>
+<p>Clothing Shop &middot; Choose where you&rsquo;d like to go</p>
+<a class="btn" href="https://www.facebook.com/share/1HHc7XZN1L/" target="_blank" rel="noopener">Business Page<small>For products and orders</small></a>
+<a class="btn alt" href="https://www.facebook.com/masfikmahadi.khan" target="_blank" rel="noopener">Personal Profile<small>For direct contact</small></a>
+</main>
+</body>
+</html>
